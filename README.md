@@ -1,3 +1,13 @@
+---
+
+## 🎥 Démonstration Vidéo
+
+Voici la démonstration complète du projet en action : SSO, connexion, gestion des rôles et MFA.
+
+👉 **[Voir la démo vidéo sur YouTube](https://youtu.be/68tWm1kaK3w)**
+
+[![Démo Keycloak](https://img.youtube.com/vi/68tWm1kaK3w/0.jpg)](https://youtu.be/68tWm1kaK3w)
+
 # Solution IAM avec Keycloak - SSO Université
 
 Mise en place d'un SSO centralisé avec Keycloak pour sécuriser l'accès aux applications de l'université via une authentification unique, une gestion des rôles, le MFA et SAML 2.0.
@@ -44,3 +54,13 @@ OIDC      OIDC
 
 **Kalidou Ba**
 Etudiant Master 2 Cybersécurité
+
+---
+
+## 🎥 Démonstration Vidéo
+
+Voici la démonstration complète du projet en action : SSO, connexion, gestion des rôles et MFA.
+
+👉 **[Voir la démo vidéo sur YouTube](https://youtu.be/68tWm1kaK3w)**
+
+[![Démo Keycloak](https://img.youtube.com/vi/68tWm1kaK3w/0.jpg)](https://youtu.be/68tWm1kaK3w)

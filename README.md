@@ -44,6 +44,3 @@ OIDC      OIDC
 
 **Kalidou Ba**
 Etudiant Master 2 Cybersécurité
-
-**Kalidou Ba**
-Etudiant en Administration Système & Cybersécurité
